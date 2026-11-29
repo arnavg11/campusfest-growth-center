@@ -1,0 +1,342 @@
+{
+ "base2025": {
+  "C01": {
+   "name": "Campus Ambassadors",
+   "identified": 600,
+   "registered": 520,
+   "visitors": 390,
+   "spend": 42000.0,
+   "reg_rate": 0.8666666666666667,
+   "show_rate": 0.75,
+   "cpv": 107.6923076923077,
+   "cpi": 70.0
+  },
+  "C02": {
+   "name": "Paid Social",
+   "identified": 960,
+   "registered": 680,
+   "visitors": 340,
+   "spend": 93000.0,
+   "reg_rate": 0.7083333333333334,
+   "show_rate": 0.5,
+   "cpv": 273.52941176470586,
+   "cpi": 96.875
+  },
+  "C03": {
+   "name": "Creator Partners",
+   "identified": 490,
+   "registered": 350,
+   "visitors": 175,
+   "spend": 59000.0,
+   "reg_rate": 0.7142857142857143,
+   "show_rate": 0.5,
+   "cpv": 337.14285714285717,
+   "cpi": 120.40816326530613
+  },
+  "C04": {
+   "name": "College Partnerships",
+   "identified": 500,
+   "registered": 450,
+   "visitors": 385,
+   "spend": 31000.0,
+   "reg_rate": 0.9,
+   "show_rate": 0.8555555555555555,
+   "cpv": 80.51948051948052,
+   "cpi": 62.0
+  },
+  "C05": {
+   "name": "Student Referrals",
+   "identified": 410,
+   "registered": 350,
+   "visitors": 275,
+   "spend": 19000.0,
+   "reg_rate": 0.8536585365853658,
+   "show_rate": 0.7857142857142857,
+   "cpv": 69.0909090909091,
+   "cpi": 46.34146341463415
+  },
+  "C06": {
+   "name": "Organic Search",
+   "identified": 290,
+   "registered": 250,
+   "visitors": 195,
+   "spend": 14000.0,
+   "reg_rate": 0.8620689655172413,
+   "show_rate": 0.78,
+   "cpv": 71.7948717948718,
+   "cpi": 48.275862068965516
+  },
+  "C07": {
+   "name": "Community Groups",
+   "identified": 250,
+   "registered": 200,
+   "visitors": 165,
+   "spend": 16000.0,
+   "reg_rate": 0.8,
+   "show_rate": 0.825,
+   "cpv": 96.96969696969697,
+   "cpi": 64.0
+  }
+ },
+ "tot": {
+  "identified": 3625,
+  "campaign_identified": 3500,
+  "registered": 2800,
+  "visitors": 2050,
+  "walkins": 125,
+  "spend": 274000.0,
+  "cpv": 133.65853658536585,
+  "reg_rate": 0.8,
+  "show_rate": 0.6875
+ },
+ "scen": {
+  "base": {
+   "budget": 300000,
+   "levers": {
+    "show_uplift": 0.04,
+    "react_rate": 0.15,
+    "walkins": 200,
+    "react_cost": 15000,
+    "ops_cost": 0
+   },
+   "total_visitors": 3393.7266639573663,
+   "total_spend": 299589.1572467885,
+   "total_reg": 3914.938909463357,
+   "total_ident": 4172.058455026346,
+   "rows": [
+    {
+     "cid": "C01",
+     "name": "Campus Ambassadors",
+     "identified": 538.4615384615385,
+     "registered": 466.6666666666667,
+     "visitors": 368.6666666666667,
+     "spend": 36488.31083681871,
+     "scale": 0.8974358974358975,
+     "cpv": 98.97371836388437,
+     "v2025": 390,
+     "cpv2025": 107.6923076923077
+    },
+    {
+     "cid": "C02",
+     "name": "Paid Social",
+     "identified": 349.4556354953028,
+     "registered": 247.53107514250613,
+     "visitors": 133.66678057695333,
+     "spend": 24999.999999999996,
+     "scale": 0.36401628697427374,
+     "cpv": 187.03225956435182,
+     "v2025": 340,
+     "cpv2025": 273.52941176470586
+    },
+    {
+     "cid": "C03",
+     "name": "Creator Partners",
+     "identified": 125.09299602121975,
+     "registered": 89.35214001515696,
+     "visitors": 48.25015560818476,
+     "spend": 9999.999999999998,
+     "scale": 0.25529182861473415,
+     "cpv": 207.25321761042528,
+     "v2025": 175,
+     "cpv2025": 337.14285714285717
+    },
+    {
+     "cid": "C04",
+     "name": "College Partnerships",
+     "identified": 1188.3116883116882,
+     "registered": 1069.4805194805194,
+     "visitors": 957.7792207792207,
+     "spend": 95523.48703317855,
+     "scale": 2.3766233766233764,
+     "cpv": 99.73434896140624,
+     "v2025": 385,
+     "cpv2025": 80.51948051948052
+    },
+    {
+     "cid": "C05",
+     "name": "Student Referrals",
+     "identified": 1021.2727272727274,
+     "registered": 871.8181818181819,
+     "visitors": 719.8727272727274,
+     "spend": 62232.72843208328,
+     "scale": 2.4909090909090907,
+     "cpv": 86.44962654420175,
+     "v2025": 275,
+     "cpv2025": 69.0909090909091
+    },
+    {
+     "cid": "C06",
+     "name": "Organic Search",
+     "identified": 431.28205128205127,
+     "registered": 371.79487179487177,
+     "visitors": 304.87179487179486,
+     "spend": 23453.109874692273,
+     "scale": 1.4871794871794872,
+     "cpv": 76.92777839470132,
+     "v2025": 195,
+     "cpv2025": 71.7948717948718
+    },
+    {
+     "cid": "C07",
+     "name": "Community Groups",
+     "identified": 318.1818181818182,
+     "registered": 254.54545454545456,
+     "visitors": 220.1818181818182,
+     "spend": 21891.52107001568,
+     "scale": 1.2727272727272727,
+     "cpv": 99.42474474408442,
+     "v2025": 165,
+     "cpv2025": 96.96969696969697
+    },
+    {
+     "cid": "NEW1",
+     "name": "Past-attendee reactivation (new)",
+     "identified": 3625.0,
+     "registered": 543.75,
+     "visitors": 440.43750000000006,
+     "spend": 15000.0,
+     "scale": NaN,
+     "cpv": 34.05704555129842,
+     "v2025": 0,
+     "cpv2025": NaN
+    },
+    {
+     "cid": "WALK",
+     "name": "Walk-ins (on-ground)",
+     "identified": 200.0,
+     "registered": 0.0,
+     "visitors": 200.0,
+     "spend": 10000.0,
+     "scale": 1.6,
+     "cpv": 50.0,
+     "v2025": 125,
+     "cpv2025": NaN
+    }
+   ]
+  },
+  "stretch": {
+   "budget": 375000,
+   "levers": {
+    "show_uplift": 0.07,
+    "react_rate": 0.22,
+    "walkins": 350,
+    "react_cost": 20000,
+    "ops_cost": 0
+   },
+   "total_visitors": 4442.870452286888,
+   "total_spend": 374631.40364212345,
+   "total_reg": 4823.7005644750125,
+   "total_ident": 5076.706473674364,
+   "rows": [
+    {
+     "cid": "C01",
+     "name": "Campus Ambassadors",
+     "identified": 661.5384615384615,
+     "registered": 573.3333333333334,
+     "visitors": 470.1333333333334,
+     "spend": 47684.17723511518,
+     "scale": 1.1025641025641026,
+     "cpv": 101.42692264984794,
+     "v2025": 390,
+     "cpv2025": 107.6923076923077
+    },
+    {
+     "cid": "C02",
+     "name": "Paid Social",
+     "identified": 349.4556354953028,
+     "registered": 247.53107514250613,
+     "visitors": 141.0927128312285,
+     "spend": 24999.999999999996,
+     "scale": 0.36401628697427374,
+     "cpv": 177.18845642938595,
+     "v2025": 340,
+     "cpv2025": 273.52941176470586
+    },
+    {
+     "cid": "C03",
+     "name": "Creator Partners",
+     "identified": 125.09299602121975,
+     "registered": 89.35214001515696,
+     "visitors": 50.93071980863947,
+     "spend": 9999.999999999998,
+     "scale": 0.25529182861473415,
+     "cpv": 196.34515352566603,
+     "v2025": 175,
+     "cpv2025": 337.14285714285717
+    },
+    {
+     "cid": "C04",
+     "name": "College Partnerships",
+     "identified": 1461.038961038961,
+     "registered": 1314.935064935065,
+     "visitors": 1209.7402597402597,
+     "spend": 124957.12505957417,
+     "scale": 2.9220779220779223,
+     "cpv": 103.2925242038348,
+     "v2025": 385,
+     "cpv2025": 80.51948051948052
+    },
+    {
+     "cid": "C05",
+     "name": "Student Referrals",
+     "identified": 1230.0,
+     "registered": 1050.0,
+     "visitors": 898.5,
+     "spend": 79252.18270800683,
+     "scale": 3.0,
+     "cpv": 88.20498910184399,
+     "v2025": 275,
+     "cpv2025": 69.0909090909091
+    },
+    {
+     "cid": "C06",
+     "name": "Organic Search",
+     "identified": 505.64102564102564,
+     "registered": 435.89743589743586,
+     "visitors": 370.51282051282055,
+     "spend": 28840.689110007675,
+     "scale": 1.7435897435897436,
+     "cpv": 77.83992216541863,
+     "v2025": 195,
+     "cpv2025": 71.7948717948718
+    },
+    {
+     "cid": "C07",
+     "name": "Community Groups",
+     "identified": 393.93939393939394,
+     "registered": 315.1515151515152,
+     "visitors": 282.0606060606061,
+     "spend": 28897.229529419597,
+     "scale": 1.5757575757575757,
+     "cpv": 102.45042699514896,
+     "v2025": 165,
+     "cpv2025": 96.96969696969697
+    },
+    {
+     "cid": "NEW1",
+     "name": "Past-attendee reactivation (new)",
+     "identified": 3625.0,
+     "registered": 797.5,
+     "visitors": 669.9000000000001,
+     "spend": 20000.0,
+     "scale": NaN,
+     "cpv": 29.855202268995367,
+     "v2025": 0,
+     "cpv2025": NaN
+    },
+    {
+     "cid": "WALK",
+     "name": "Walk-ins (on-ground)",
+     "identified": 350.0,
+     "registered": 0.0,
+     "visitors": 350.0,
+     "spend": 10000.0,
+     "scale": 2.8,
+     "cpv": 28.571428571428573,
+     "v2025": 125,
+     "cpv2025": NaN
+    }
+   ]
+  }
+ }
+}
